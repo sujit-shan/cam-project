@@ -1,0 +1,33 @@
+# Root .gitignore for the workspace
+
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python caching
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+backend/camera_dashboard.db*
+
+# Local logs
+*.log
+logs/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
